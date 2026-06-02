@@ -1,0 +1,39 @@
+# Cache y backups
+.cache/
+.backups/
+.url_history.json
+.last_excel.txt
+.ruff_cache/
+.tmp_pytest/
+
+# Logs
+*.log
+app.log
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Claude Code tooling
+.agents/
+.claude/
+.codex/
+.mcp.json
+
+# Build artifacts
+build/
+dist/
+
+# Data files
+*.xlsx

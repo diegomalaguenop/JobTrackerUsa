@@ -1,0 +1,50 @@
+# Configuración Job Link to Excel
+
+app:
+  title: "Job Link to Excel"
+  default_excel: "job_applications.xlsx"
+  request_timeout: 20
+  max_retries: 3
+  retry_delay: 2
+  rate_limit_delay: 1.0  # segundos entre peticiones
+  cache_enabled: true
+  cache_ttl_hours: 24
+  history_size: 20
+
+headers:
+  - "CV"
+  - "#"
+  - "Opt"
+  - "Applied Website"
+  - "Status"
+  - "Found"
+  - "Applied Date"
+  - "Job Title"
+  - "Job Description"
+  - "Job Summary"
+  - "Responsibilities"
+  - "Requirements"
+  - "Final Company"
+  - "Pay/Salary Range"
+  - "Pref"
+  - "Type"
+  - "Location"
+  - "Contact"
+  - "Job Post"
+  - "Benefits"
+  - "User"
+  - "Password"
+  - "Expected Salary"
+  - "Industry"
+  - "Next Steps"
+  - "Recruiting Company"
+  - "Apply Link"
+  - "Apply Type"
+  - "Archived"
+  - "Not Selected"
+  - "External ID"
+  - "Extraction Status"
+  - "Extraction Reason"
+  - "Extraction Error"
+  - "Missing Fields"
+  - "Extracted At"
